@@ -279,3 +279,7 @@ If you find this work useful, please cite our paper:
 <p align="center">
 Made with ❤️ at University of Toronto, Vector Institute, and University Health Network
 </p>
+
+## Related MCP server
+
+- [ClinicalTrials.gov Biotech Studies MCP](https://mcpstamp.com/free-servers/clinicaltrials-gov-biotech-studies-mcp/) lets AI agents search active clinical trials, phases, and eligibility criteria with zero API keys.
